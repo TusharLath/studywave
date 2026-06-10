@@ -1,0 +1,143 @@
+/* =========================
+   POMODORO PAGE
+========================= */
+
+.pomodoro-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:40px;
+}
+
+.pomodoro-title h1{
+    font-size:58px;
+    color:#d6a86c;
+    margin-bottom:10px;
+}
+
+.pomodoro-title p{
+    font-size:18px;
+    color:#cfcfcf;
+}
+
+.pomodoro-top-image{
+    font-size:90px;
+}
+
+.pomodoro-layout{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:25px;
+}
+
+.timer-card,
+.overview-card{
+    background:#0b0b0b;
+    border:1px solid #1f1f1f;
+    border-radius:30px;
+    padding:30px;
+}
+
+.mode-switch{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    margin-bottom:30px;
+}
+
+.mode-switch button{
+    border:none;
+    padding:15px 40px;
+    border-radius:14px;
+    cursor:pointer;
+    font-size:18px;
+    font-weight:600;
+}
+
+.active-mode{
+    background:#d6a86c;
+    color:black;
+}
+.timer-circle{
+    width:380px;
+    height:380px;
+    border:12px solid #d6a86c;
+    border-radius:50%;
+    margin:30px auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow: 0 0 25px rgba(214,168,108,0.25);
+}
+
+.timer-content{
+    text-align:center;
+}
+
+.timer-emoji{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+#timer{
+    font-size:72px;
+    color:white;
+    margin-bottom:10px;
+}
+
+.timer-content p{
+    color:#d6a86c;
+    font-size:24px;
+    font-weight:600;
+}
+
+.timer-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:30px;
+}
+
+.timer-buttons button{
+    padding:15px 35px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+    background:#171717;
+    color:white;
+    font-size:18px;
+    font-weight:600;
+    transition:0.3s;
+}
+.timer-buttons button:hover{
+    transform: translateY(-2px);
+}
+
+.start-btn{
+    background:#d6a86c !important;
+    color:black !important;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-top:25px;
+}
+
+.overview-card h2{
+    margin-bottom:20px;
+}
+
+.stat-box{
+    background:#171717;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+}
+
+.stat-box h2{
+    color:#d6a86c;
+    font-size:48px;
+    margin-bottom:10px;
+}

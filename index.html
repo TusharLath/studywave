@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyWave</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Background Video -->
+
+    <video autoplay muted loop id="bg-video">
+        <source src="rain.mp4" type="video/mp4">
+    </video>
+
+    <!-- Dark Overlay -->
+
+    <div class="overlay"></div>
+
+    <!-- MAIN -->
+
+    <div class="main-container">
+
+        <!-- SIDEBAR -->
+
+        <div class="sidebar">
+
+            <div class="logo">
+                <h1>🌙 StudyWave</h1>
+                <p>Focus • Learn • Grow</p>
+            </div>
+
+            <ul>
+
+               <li onclick="window.location.href='index.html'">
+               <i class="fa-solid fa-house"></i>
+               Home
+               </li>
+
+                <li onclick="window.location.href='tasks.html'">
+                <i class="fa-solid fa-list-check"></i>
+                Tasks
+                </li>
+
+               <li onclick="window.location.href='pomodoro.html'">
+               <i class="fa-solid fa-clock"></i>
+                Pomodoro
+               </li>
+
+                <li onclick="window.location.href='notes.html'">
+                <i class="fa-solid fa-note-sticky"></i>
+                Notes
+                </li>
+
+                <li onclick="window.location.href='analytics.html'">
+                <i class="fa-solid fa-chart-line"></i>
+                Analytics
+                </li>
+
+                <li onclick="window.location.href='settings.html'">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- CONTENT -->
+
+        <div class="content">
+
+            <!-- TOP BAR -->
+
+            <div class="top-bar">
+
+                <div id="home">
+                    <h2 id="greeting"></h2>
+
+                    <p class="subtitle">
+                        Keep pushing yourself ✨
+                    </p>
+                </div>
+
+                <div class="top-icons">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <i class="fa-solid fa-gear"></i>
+
+                </div>
+
+            </div>
+
+            <!-- CLOCK -->
+
+            <div class="clock-section">
+
+                <h1 id="clock"></h1>
+
+                <p id="date"></p>
+
+            </div>
+
+            <!-- CARDS -->
+
+            <div class="cards">
+
+                <!-- TODO -->
+
+                 <div id="tasks" class="card todo-card">
+
+                    <h3>📝 Today's Tasks</h3>
+
+                    <div class="todo-input">
+
+                         <input type="text"
+                         id="taskInput"
+                         placeholder="Add new task..."
+                         onkeypress="handleEnter(event)">
+
+                        <button onclick="addTask()">
+                            Add
+                        </button>
+
+                    </div>
+
+                    <ul id="taskList"></ul>
+
+                    <p id="emptyMessage" class="empty-state">
+                    No tasks yet ✨
+                    </p>
+
+                </div>
+
+                <!-- WEATHER -->
+
+                <div class="card weather-card">
+
+                <h3>🌧️ Weather</h3>
+
+                <h1>27°C</h1>
+
+                <p>Light Rain</p>
+
+                <span>Shimla, India</span>
+
+                <p class="weather-info">Humidity: 87%</p>
+
+                <p class="weather-info">Wind: 12 km/h</p>
+
+                </div>
+
+                <!-- TIMER -->
+
+              <div id="pomodoro" class="card timer-card">
+
+              <h3>⌛ Focus Timer</h3>
+
+              <h1 id="pomodoroTime">25:00</h1>
+
+              <button onclick="startPomodoro()">
+              Start
+              </button>
+
+              <button onclick="resetPomodoro()">
+              Reset
+              </button>
+
+              </div>
+
+              <!-- NOTES -->
+
+             <div id="notes" class="card notes-card">
+
+              <h3>📝 Notes</h3>
+
+              <textarea
+              id="notesInput"
+              placeholder="Write your notes here...">
+              </textarea>
+
+              <button onclick="saveNotes()">
+              Save Notes
+              </button>
+
+              </div>
+
+                <!-- QUOTE -->
+
+                <div class="card quote-card">
+
+                    <h3>💭 Daily Quote</h3>
+
+                    <p>
+                        “Discipline is choosing between what you want now and what you want most.”
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

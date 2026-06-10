@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro - StudyWave</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pomodoro.css">
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <div class="logo">
+            <h1>🌙 StudyWave</h1>
+            <p>Focus • Learn • Grow</p>
+        </div>
+
+        <ul>
+
+            <li onclick="window.location.href='index.html'">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </li>
+
+            <li onclick="window.location.href='tasks.html'">
+                <i class="fa-solid fa-list-check"></i>
+                Tasks
+            </li>
+
+            <li class="active">
+                <i class="fa-solid fa-clock"></i>
+                Pomodoro
+            </li>
+
+            <li onclick="window.location.href='notes.html'">
+                <i class="fa-solid fa-note-sticky"></i>
+                Notes
+            </li>
+
+            <li onclick="window.location.href='analytics.html'">
+                <i class="fa-solid fa-chart-line"></i>
+                Analytics
+            </li>
+
+            <li onclick="window.location.href='settings.html'">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <div class="pomodoro-header">
+
+            <div class="pomodoro-title">
+                <h1>🍅 Pomodoro Timer</h1>
+                <p class="subtitle">
+                    Stay focused. Get more done.
+                </p>
+            </div>
+
+            <div class="pomodoro-top-image">
+                🍅
+            </div>
+
+        </div>
+
+        <div class="pomodoro-layout">
+
+            <!-- LEFT -->
+            <div class="timer-card">
+
+                <div class="mode-switch">
+
+                    <button class="active-mode" id="focusBtn">
+                        Focus
+                    </button>
+
+                    <button id="breakBtn">
+                        Break
+                    </button>
+
+                </div>
+
+                <div class="timer-circle">
+
+                    <div class="timer-content">
+
+                        <div class="timer-emoji">
+                            🍅
+                        </div>
+
+                        <h2 id="timer">
+                            25:00
+                        </h2>
+
+                        <p>
+                            Focus Time
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="timer-buttons">
+
+                    <button id="resetBtn">
+                        Reset
+                    </button>
+
+                    <button class="start-btn" id="startBtn">
+                        Start
+                    </button>
+
+                    <button id="pauseBtn">
+                        Pause
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT -->
+            <div class="overview-card">
+
+                <h2>Overview</h2>
+
+                <div class="stats-grid">
+
+                    <div class="stat-box">
+                       <h2 id="focusSessions">0</h2>
+                       <p>Focus Sessions</p>
+                    </div>
+
+                    <div class="stat-box">
+                        <h2 id="breakSessions">0</h2>
+                        <p>Breaks</p>
+                    </div>
+
+                    <div class="stat-box">
+                        <h2 id="tasksCompleted">0</h2>
+                        <p>Tasks Completed</p>
+                    </div>
+
+                    <div class="stat-box">
+                        <h2 id="focusTime">0h</h2>
+                        <p>Focus Time</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<script src="pomodoro.js"></script>
+</body>
+</html>
